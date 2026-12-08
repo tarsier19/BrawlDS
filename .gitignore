@@ -1,0 +1,18 @@
+# Build
+build/
+*.o
+*.d
+*.elf
+*.nds
+*.lst
+*.map
+
+# Copie di sicurezza locali
+backup*/
+
+# Editor / sistema
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+.DS_Store
