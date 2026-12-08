@@ -1,9 +1,11 @@
 # BrawlDS
 
+> ⚠️ **Versione beta – progetto ancora incompleto.** Il gioco è in sviluppo: possono esserci bug, contenuti mancanti e parti non ancora testate su hardware reale (in particolare il gioco Wi‑Fi tra due DS). Segnalazioni e contributi sono benvenuti!
+
 **BrawlDS** è un platform fighter 1v1 open source per **Nintendo DS**, scritto in C con devkitPro (libnds + calico + dswifi).
 Due leggende si sfidano su arene sospese: l'obiettivo è accumulare danno sull'avversario e scagliarlo fuori dallo schermo.
 
-> *English:* BrawlDS is an open source 1v1 platform fighter for the Nintendo DS, written in C with devkitPro. It features 24 directional moves, local multiplayer, CPU opponents and Wi‑Fi play between two DS consoles.
+> *English:* **Beta, work in progress.** BrawlDS is an open source 1v1 platform fighter for the Nintendo DS, written in C with devkitPro. It features 24 directional moves, local multiplayer, CPU opponents and Wi‑Fi play between two DS consoles.
 
 ## Caratteristiche
 
